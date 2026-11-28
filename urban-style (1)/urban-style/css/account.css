@@ -1,0 +1,11 @@
+.acc{max-width:520px;margin:40px auto 80px}
+.acc h1{font-size:clamp(28px,5vw,40px);margin-bottom:18px}
+.pwrap{position:relative}.pwrap input{padding-right:70px}
+.eye{position:absolute;right:6px;top:50%;translate:0 -50%;border:0;background:none;cursor:pointer;font-size:13px;color:var(--mute);padding:6px 8px;border-radius:6px}
+.eye:hover{background:var(--tile)}
+.meter{height:6px;border-radius:3px;background:var(--tile);margin-top:8px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;border-radius:3px;background:var(--err);transition:width .35s,background .35s}
+.mtxt{font-size:13px;color:var(--mute);margin-top:4px;min-height:1.2em}
+.rules{list-style:none;padding:0;margin:10px 0 0;font-size:13px;color:var(--mute);display:grid;gap:3px}
+.rules li::before{content:"○ ";transition:color .2s}.rules li.ok{color:var(--ok)}.rules li.ok::before{content:"✓ "}
+.okmsg{color:var(--ok);font-size:14px;min-height:1em;margin-top:4px}

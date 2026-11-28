@@ -1,0 +1,36 @@
+.ahero{padding:56px 0 24px;max-width:760px}.ahero h1{font-size:clamp(36px,6vw,68px);font-weight:900;margin-bottom:18px}
+.ahero p{color:var(--mute);font-size:18px;max-width:58ch;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:36px 0 56px}
+.stat{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:22px}
+.stat b{display:block;font-size:clamp(32px,5vw,48px);letter-spacing:-.04em;color:var(--acc);line-height:1}.stat span{color:var(--mute);font-size:14px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:56px}@media(max-width:760px){.vals{grid-template-columns:1fr}}
+.feat{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:24px;transition:transform .25s,border-color .2s}.feat:hover{transform:translateY(-5px);border-color:var(--acc)}
+.feat .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--tile);font-size:22px;margin-bottom:14px}
+.feat h3{font-size:19px;margin-bottom:6px}.feat p{margin:0;color:var(--mute);font-size:15px}
+.team{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:20px 0 56px}@media(max-width:900px){.team{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.team{grid-template-columns:repeat(2,1fr)}}
+.member{text-align:center;padding:20px 10px;background:var(--surf);border:1px solid var(--line);border-radius:12px;transition:transform .25s}
+.member:hover{transform:translateY(-5px)}
+.av{width:64px;height:64px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font-weight:900;font-size:24px;background:var(--acc);color:var(--accink);transition:transform .4s}
+.member:hover .av{transform:rotate(360deg)}
+.member b{font-size:15px;display:block;line-height:1.3}
+.faq{margin-bottom:64px;display:grid;gap:8px}
+.faq details{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:border-color .2s}
+.faq details[open]{border-color:var(--acc)}
+.faq summary{cursor:pointer;font-weight:500;padding:16px 28px 16px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;translate:0 -50%;font-size:24px;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 16px;color:var(--mute);animation:fadeIn .35s}
+@keyframes fadeIn{from{opacity:0;translate:0 -6px}}
+/* Liên hệ */
+.cinfo{display:grid;gap:12px}
+.ci{display:flex;gap:14px;align-items:flex-start;background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:16px;transition:transform .25s}
+.ci:hover{transform:translateX(5px)}.ci .ic{font-size:22px;width:40px;height:40px;display:grid;place-items:center;background:var(--tile);border-radius:10px;flex:none}
+.ci b{display:block}.ci span,.ci a{color:var(--mute);font-size:15px}
+.done{text-align:center;padding:24px 0}
+.done svg{width:84px;height:84px}.done circle,.done path{fill:none;stroke:var(--ok);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:200;stroke-dashoffset:200;animation:draw .7s .1s ease forwards}
+.done path{animation-delay:.6s;stroke-dasharray:60;stroke-dashoffset:60}
+@keyframes draw{to{stroke-dashoffset:0}}
+.tag{display:inline-block;background:var(--tile);border-radius:6px;padding:2px 10px;font-size:13px}
+.tag.new{background:var(--acc);color:var(--accink)}
