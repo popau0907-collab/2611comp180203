@@ -1,2 +1,0 @@
-.sub{display:flex;gap:6px;margin-bottom:24px;flex-wrap:wrap}
-.form2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:600px){.form2{grid-template-columns:1fr}}

@@ -1,3 +1,0 @@
-Bỏ ảnh sản phẩm vào thư mục này (jpg, png hoặc webp).
-Đặt tên không dấu, không khoảng trắng, ví dụ: ao-thun-den.jpg
-Sau đó khai báo tên file trong js/products-data.js, mục images của sản phẩm đó.
